@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Study Planner Agent</title><link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+  <header><h1>Study planner agent</h1><button id="logout" hidden>Log out</button></header>
+  <form id="login" hidden>
+    <label for="password">Password</label>
+    <input id="password" type="password" required maxlength="128" autocomplete="current-password">
+    <button>Log in</button>
+  </form>
+  <section id="app" hidden>
+    <ol id="steps"><li>Understand</li><li>Decide</li><li>Use tool</li><li>Process</li><li>Respond</li></ol>
+    <div id="chat" aria-live="polite"><p class="msg bot">Ask me to check the weather, calculate something or manage your tasks.</p></div>
+    <form id="ask">
+      <input id="message" required maxlength="2000" aria-label="Message" placeholder="Check the weather in Pune">
+      <button id="send">Send</button>
+    </form>
+    <label class="allow"><input id="allow" type="checkbox"> Let the agent mark tasks done for this message</label>
+  </section>
+  <p id="error" role="alert"></p>
+</main>
+<script src="/static/app.js" defer></script>
+</body>
+</html>
